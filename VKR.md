@@ -31,4 +31,4 @@
 
 ![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A0.png)
 
-![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A4.png)
+**DFD**
