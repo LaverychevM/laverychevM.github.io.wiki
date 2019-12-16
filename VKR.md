@@ -32,3 +32,25 @@
 ![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A0.png)
 
 **DFD**
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A1.png)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A2.png)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A3.png)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A4.png)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A5.png)
+
+* [ER-диаграмма потоков](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/ERD-flow.txt)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/ERD-flow.png)
+
+* [ER-диаграмма ролей](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/ERD-role.txt)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/ERD-role.png)
+
+* [ER-диаграмма модулей](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/ERD-modules.txt)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/ERD-modules.png)
