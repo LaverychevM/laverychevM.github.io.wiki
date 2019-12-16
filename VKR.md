@@ -24,3 +24,11 @@
 
 **Цель моделирования:**
 отследить путь развития и трансформации исходной информации в аналитические данные
+
+**IDEF**
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A-0.png)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A0.png)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A4.png)
