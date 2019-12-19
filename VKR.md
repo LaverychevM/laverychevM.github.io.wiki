@@ -31,17 +31,25 @@
 
 ![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/А0.png)
 
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/А1.png)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/А2.png)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/А4.png)
+
 **DFD**
 
-![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/%D0%901.png)
 
-![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A2.png)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/А12.png)
+
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/А22.png)
 
 ![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A3.png)
 
-![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A4.png)
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/А43.png)
 
-![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A5.png)
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/А5.png)
 
 * [ER-диаграмма потоков](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/ERD-flow.txt)
 
