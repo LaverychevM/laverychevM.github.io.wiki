@@ -27,9 +27,9 @@
 
 **IDEF**
 
-![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A-0.png)
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/А-0.png)
 
-![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A0.png)
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/А0.png)
 
 **DFD**
 
