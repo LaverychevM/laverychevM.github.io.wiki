@@ -33,7 +33,7 @@
 
 **DFD**
 
-![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A1.png)
+![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/%D0%901.png)
 
 ![blah](https://github.com/LaverychevM/laverychevM.github.io/blob/master/VKR/A2.png)
 
